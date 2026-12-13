@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Scout • From hiring request to evidence</title>
+    <style>
+      @font-face {
+        font-family: DM;
+        src: url("dm-sans.woff2") format("woff2");
+        font-weight: 100 1000;
+        font-display: swap;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #171a32;
+        background: #f6f7fc;
+        font:
+          16px/1.5 DM,
+          system-ui,
+          sans-serif;
+      }
+      main {
+        width: min(1392px, 92%);
+        margin: auto;
+      }
+      header,
+      header nav,
+      .logo,
+      footer,
+      button {
+        display: flex;
+        align-items: center;
+      }
+      header,
+      footer {
+        justify-content: space-between;
+        gap: 18px;
+      }
+      header {
+        height: 83px;
+        border-bottom: 1px solid #dfe2ee;
+      }
+      header nav {
+        gap: 25px;
+      }
+      a {
+        text-decoration: none;
+        font-weight: 580;
+        color: #434f69;
+        font-size: 15px;
+      }
+      a:hover {
+        color: #473ddd;
+        text-decoration: underline;
+      }
+      .logo {
+        gap: 10px;
+        font-size: 27px;
+        letter-spacing: -1.4px;
+        color: #14192e;
+        font-weight: 770;
+      }
+      h1 {
+        font-size: clamp(31px, 3.35vw, 52px);
+        margin: 32px 0 24px;
+        line-height: 1.1;
+        letter-spacing: -0.055em;
+        font-weight: 680;
+      }
+      section {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 296px;
+        gap: 28px;
+        align-items: start;
+      }
+      video {
+        width: 100%;
+        display: block;
+        background: #161a2c;
+        aspect-ratio: 16/9;
+        border-radius: 14px;
+        box-shadow: 0 7px 23px #1921430f;
+      }
+      aside {
+        padding: 5px 0;
+      }
+      h2 {
+        font-size: 19px;
+        letter-spacing: -0.5px;
+        font-weight: 670;
+        margin: 0 14px 17px;
+      }
+      button {
+        width: 100%;
+        border: 0;
+        border-radius: 10px;
+        background: none;
+        text-align: left;
+        cursor: pointer;
+        gap: 13px;
+        color: inherit;
+        font:
+          560 15px/1.45 DM,
+          system-ui,
+          sans-serif;
+        padding: 15px 13px;
+      }
+      button time {
+        font-size: 13px;
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+        color: #5e6782;
+      }
+      button[aria-current="true"],
+      button:hover {
+        background: #e8e8ff;
+        color: #4036cd;
+      }
+      button[aria-current="true"] time {
+        color: inherit;
+      }
+      aside p {
+        font-size: 14px;
+        margin: 19px 14px 0;
+        padding-top: 18px;
+        border-top: 1px solid #d8deea;
+        color: #616a81;
+        line-height: 1.6;
+      }
+      footer {
+        padding: 19px 0 35px;
+        color: #5c647e;
+        font-size: 14px;
+        max-width: calc(100% - 324px);
+      }
+      footer a {
+        color: #473ddd;
+      }
+      @media (max-width: 950px) {
+        section {
+          grid-template-columns: 1fr;
+          gap: 22px;
+        }
+        aside {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+        }
+        aside h2,
+        aside p {
+          grid-column: 1/-1;
+        }
+        footer {
+          max-width: none;
+        }
+      }
+      @media (max-width: 650px) {
+        header {
+          height: 67px;
+        }
+        header nav {
+          gap: 12px;
+        }
+        header a,
+        footer a,
+        footer {
+          font-size: 13px;
+        }
+        .logo {
+          font-size: 23px;
+          gap: 6px;
+        }
+        .logo svg {
+          width: 26px;
+        }
+        aside {
+          display: block;
+        }
+        h1 {
+          margin: 25px 0 19px;
+        }
+        aside h2 {
+          margin-bottom: 5px;
+        }
+        button {
+          padding: 11px 12px;
+        }
+        video {
+          border-radius: 8px;
+        }
+        footer {
+          flex-wrap: wrap;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <a class="logo" href="./"
+          ><svg viewBox="0 0 38 38" width="32" height="32" color="#473ddd" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="4.6">
+              <path d="M4 25 A16 16 0 0 1 29 6 M34 13 A16 16 0 0 1 9 32" />
+              <path d="M11 21 A8 8 0 0 1 22 11 M27 17 A8 8 0 0 1 16 27" />
+            </g>
+            <path d="M3 33 15 16 35 5 23 22Z" fill="currentColor" /></svg
+          >Scout</a
+        >
+        <nav>
+          <a href="./">Sample briefs</a><a href="design.pdf">Design note</a
+          ><a href="https://github.com/HaroonSaifi17/talent-market-scout">GitHub ↗</a>
+        </nav>
+      </header>
+      <h1>From hiring request to evidence</h1>
+      <section>
+        <video
+          controls
+          playsinline
+          preload="metadata"
+          poster="cover.jpg"
+          src="walkthrough.mp4"
+          aria-label="Scout code and application walkthrough"
+        >
+          <track kind="captions" src="walkthrough.vtt" srclang="en" label="English" />
+        </video>
+        <aside>
+          <h2>Walkthrough</h2>
+          <button data-at="0" aria-current="true"><time>00:00</time>Reading a market brief</button>
+          <button data-at="21.9"><time>00:22</time>Clarify and approve</button>
+          <button data-at="52.4"><time>00:52</time>Three search passes</button>
+          <button data-at="61.67"><time>01:02</time>Inside the graph</button>
+          <button data-at="83.77"><time>01:24</time>Tool calls and batches</button>
+          <button data-at="109.4"><time>01:49</time>Relevance and skills</button>
+          <button data-at="131.97"><time>02:12</time>Checking the salary</button>
+          <p>
+            Recorded in Chromium and Neovim using historical job postings. Narration generated
+            locally with Kokoro.
+          </p>
+        </aside>
+      </section>
+      <footer>
+        <span>2 min 47 sec &nbsp; / &nbsp; English captions available</span
+        ><a href="walkthrough.mp4" download>Download video ↓</a>
+      </footer>
+    </main>
+    <script>
+      const video = document.querySelector("video");
+      const chapters = [...document.querySelectorAll("button")];
+      chapters.forEach((el) =>
+        el.addEventListener("click", () => {
+          video.currentTime = Number(el.dataset.at);
+          video.play().catch(() => video.focus());
+        }),
+      );
+      video.addEventListener("timeupdate", () => {
+        const now = chapters.filter((el) => Number(el.dataset.at) <= video.currentTime).at(-1);
+        chapters.forEach((el) => el.setAttribute("aria-current", String(el === now)));
+      });
+    </script>
+  </body>
+</html>

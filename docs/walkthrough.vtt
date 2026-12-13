@@ -1,0 +1,184 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:01.790
+Eight job ads.
+
+00:00:01.790 --> 00:00:03.350
+Six disclose pay.
+
+00:00:03.350 --> 00:00:06.301
+Only five belong in a salary calculation.
+
+00:00:06.301 --> 00:00:10.423
+That difference is why Scout keeps the
+evidence behind every number.
+
+00:00:10.900 --> 00:00:13.654
+Here's the finished brief for a data
+engineer.
+
+00:00:13.654 --> 00:00:16.569
+Each line is one employer's salary range.
+
+00:00:16.569 --> 00:00:18.519
+The dot marks its midpoint.
+
+00:00:18.519 --> 00:00:21.642
+Select a range and you can check the
+original ad.
+
+00:00:22.100 --> 00:00:24.770
+Now let's try a less precise request.
+
+00:00:24.770 --> 00:00:27.464
+We're hiring a designer in the United
+States.
+
+00:00:27.464 --> 00:00:30.059
+I'll use the saved postings so we can
+reproduce
+
+00:00:30.059 --> 00:00:32.946
+this search, and turn on plan review.
+
+00:00:33.400 --> 00:00:35.914
+Scout asks which kind of designer we mean.
+
+00:00:35.914 --> 00:00:38.187
+Watch what happens when I refresh.
+
+00:00:38.187 --> 00:00:39.912
+The question is still there.
+
+00:00:39.912 --> 00:00:42.427
+I'll specify a senior product designer.
+
+00:00:42.867 --> 00:00:47.288
+Before making a request to the jobs
+provider, Scout shows the title variants,
+
+00:00:47.288 --> 00:00:50.617
+the time window, and a target of eight
+matching ads.
+
+00:00:50.617 --> 00:00:52.149
+Let's approve that plan.
+
+00:00:52.600 --> 00:00:54.971
+In thirty days, we get two matches.
+
+00:00:54.971 --> 00:00:57.833
+Expanding the window adds three, then one.
+
+00:00:57.833 --> 00:01:01.427
+The search stops at six, and flags the
+evidence as thin.
+
+00:01:02.167 --> 00:01:04.112
+Here's the graph in the editor.
+
+00:01:04.112 --> 00:01:08.589
+The first conditional edge routes ambiguous
+requests to clarification.
+
+00:01:08.589 --> 00:01:11.189
+Clear requests can go straight to the
+search.
+
+00:01:11.633 --> 00:01:13.927
+The interrupt lives in its own node.
+
+00:01:13.927 --> 00:01:16.833
+A checkpoint in SQLite saves this thread.
+
+00:01:16.833 --> 00:01:19.791
+When the answer comes back, a resume
+command continues
+
+00:01:19.791 --> 00:01:23.528
+that same thread, without repeating a
+network call.
+
+00:01:23.967 --> 00:01:27.132
+In live mode, the model calls a LangChain
+tool.
+
+00:01:27.132 --> 00:01:31.733
+It chooses which approved titles to try,
+and how many pages to fetch.
+
+00:01:31.733 --> 00:01:35.603
+Python checks the arguments before
+contacting the jobs API.
+
+00:01:36.067 --> 00:01:38.636
+After deduplication, LangGraph sends
+
+00:01:38.636 --> 00:01:41.882
+batches of sixteen ads to parallel workers.
+
+00:01:41.882 --> 00:01:46.260
+Each response must contain the exact
+posting IDs it received.
+
+00:01:46.260 --> 00:01:49.140
+Invalid output gets one repair attempt.
+
+00:01:49.600 --> 00:01:53.097
+The second decision happens here, after
+relevance checks.
+
+00:01:53.097 --> 00:01:57.243
+An ad that mentions a designer might
+actually be hiring a manager.
+
+00:01:57.243 --> 00:02:00.346
+Counting raw results could stop the search
+too soon.
+
+00:02:00.800 --> 00:02:04.706
+For skills, Scout checks literal mentions
+against the listing.
+
+00:02:04.706 --> 00:02:09.464
+A spelling variant like Postgres maps to
+the same key as PostgreSQL.
+
+00:02:09.464 --> 00:02:11.733
+Each ad gets one vote per skill.
+
+00:02:12.167 --> 00:02:13.961
+Back to that missing salary.
+
+00:02:13.961 --> 00:02:18.416
+Team Velocity lists a starting rate of a
+hundred and twenty thousand dollars.
+
+00:02:18.416 --> 00:02:22.519
+It's a disclosure, but there's no upper
+bound to calculate a midpoint.
+
+00:02:22.967 --> 00:02:26.223
+Across the five complete ranges, the median
+midpoint
+
+00:02:26.223 --> 00:02:29.161
+is a hundred and twenty six thousand
+dollars.
+
+00:02:29.161 --> 00:02:32.078
+The Pydantic schema checks those numbers
+
+00:02:32.078 --> 00:02:34.651
+against the underlying ads before export.
+
+00:02:35.400 --> 00:02:39.534
+The result is a brief you can share, and a
+record you can question.
+
+00:02:39.534 --> 00:02:42.362
+These ads span different seniority levels.
+
+00:02:42.362 --> 00:02:46.432
+Before setting an offer, I'd narrow the
+search to the level we're hiring.
