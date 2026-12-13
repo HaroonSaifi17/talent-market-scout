@@ -1,0 +1,540 @@
+{
+  "compensation": {
+    "comparable_ids": [
+      "e2ae654c0f",
+      "25d91ee660",
+      "ba68d75cba",
+      "6cb434237a",
+      "3cc8e00032",
+      "257526da75"
+    ],
+    "currency": "USD",
+    "disclosed_ids": [
+      "e2ae654c0f",
+      "25d91ee660",
+      "ba68d75cba",
+      "6cb434237a",
+      "3cc8e00032",
+      "257526da75"
+    ],
+    "disclosure_pct": 100.0,
+    "median": 158750.0,
+    "period": "annual",
+    "q1": 135000.0,
+    "q3": 176548.75
+  },
+  "demand": {
+    "count": 6,
+    "employers": [
+      {
+        "count": 1,
+        "ids": [
+          "e2ae654c0f"
+        ],
+        "name": "BuilderTREND"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "6cb434237a"
+        ],
+        "name": "Cleerly, Inc."
+      },
+      {
+        "count": 1,
+        "ids": [
+          "25d91ee660"
+        ],
+        "name": "Enlyte Group, LLC"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "257526da75"
+        ],
+        "name": "Gladly"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "ba68d75cba"
+        ],
+        "name": "Paradigm Information Services, Inc."
+      },
+      {
+        "count": 1,
+        "ids": [
+          "3cc8e00032"
+        ],
+        "name": "Pawlicy Advisor"
+      }
+    ],
+    "recent_ids": [
+      "e2ae654c0f"
+    ]
+  },
+  "evidence": [
+    {
+      "date": "2026-12-08",
+      "employer": "BuilderTREND",
+      "id": "e2ae654c0f",
+      "location": "United States",
+      "pay": {
+        "annual_midpoint": 150000.0,
+        "currency": "USD",
+        "disclosed": true,
+        "excluded": null,
+        "high": 165000.0,
+        "low": 135000.0,
+        "period": "annual"
+      },
+      "skills": [
+        "Claude",
+        "Design systems",
+        "Figma",
+        "Lovable",
+        "Prototyping",
+        "User research"
+      ],
+      "title": "Senior Product Designer",
+      "url": "https://himalayas.app/companies/buildertrend/jobs/senior-product-designer"
+    },
+    {
+      "date": "2026-11-23",
+      "employer": "Enlyte Group, LLC",
+      "id": "25d91ee660",
+      "location": "United States",
+      "pay": {
+        "annual_midpoint": 106850.0,
+        "currency": "USD",
+        "disclosed": true,
+        "excluded": null,
+        "high": 115000.0,
+        "low": 98700.0,
+        "period": "annual"
+      },
+      "skills": [
+        "Design systems",
+        "Product analytics",
+        "Prototyping",
+        "User research",
+        "Wireframing"
+      ],
+      "title": "Senior Product Designer",
+      "url": "https://himalayas.app/companies/enlyte-group-llc/jobs/senior-product-designer"
+    },
+    {
+      "date": "2026-10-29",
+      "employer": "Paradigm Information Services, Inc.",
+      "id": "ba68d75cba",
+      "location": "United States",
+      "pay": {
+        "annual_midpoint": 130000.0,
+        "currency": "USD",
+        "disclosed": true,
+        "excluded": null,
+        "high": 65.0,
+        "low": 60.0,
+        "period": "hourly"
+      },
+      "skills": [
+        "Design systems",
+        "Figma",
+        "Interaction design",
+        "Prototyping",
+        "Usability testing",
+        "User research",
+        "Visual design",
+        "Wireframing"
+      ],
+      "title": "Senior Product Designer",
+      "url": "https://himalayas.app/companies/paradigm-information-services-inc/jobs/senior-product-designer"
+    },
+    {
+      "date": "2026-10-18",
+      "employer": "Cleerly, Inc.",
+      "id": "6cb434237a",
+      "location": "United States",
+      "pay": {
+        "annual_midpoint": 179565.0,
+        "currency": "USD",
+        "disclosed": true,
+        "excluded": null,
+        "high": 192180.0,
+        "low": 166950.0,
+        "period": "annual"
+      },
+      "skills": [
+        "Design systems",
+        "Figma",
+        "Interaction design",
+        "Prototyping",
+        "User research",
+        "Wireframing"
+      ],
+      "title": "Sr. Product Designer",
+      "url": "https://himalayas.app/companies/cleerly-inc/jobs/sr-product-designer"
+    },
+    {
+      "date": "2026-10-16",
+      "employer": "Pawlicy Advisor",
+      "id": "3cc8e00032",
+      "location": "United States",
+      "pay": {
+        "annual_midpoint": 182500.0,
+        "currency": "USD",
+        "disclosed": true,
+        "excluded": null,
+        "high": 200000.0,
+        "low": 165000.0,
+        "period": "annual"
+      },
+      "skills": [
+        "Design systems",
+        "User research",
+        "Wireframing"
+      ],
+      "title": "Senior Product Designer",
+      "url": "https://himalayas.app/companies/pawlicy-advisor/jobs/senior-product-designer"
+    },
+    {
+      "date": "2026-09-16",
+      "employer": "Gladly",
+      "id": "257526da75",
+      "location": "United States",
+      "pay": {
+        "annual_midpoint": 167500.0,
+        "currency": "USD",
+        "disclosed": true,
+        "excluded": null,
+        "high": 185000.0,
+        "low": 150000.0,
+        "period": "annual"
+      },
+      "skills": [
+        "Design systems",
+        "Interaction design",
+        "Prototyping",
+        "User research",
+        "Visual design"
+      ],
+      "title": "Senior Product Designer, AI Platform",
+      "url": "https://himalayas.app/companies/gladly/jobs/senior-product-designer-ai-platform"
+    }
+  ],
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "Provisional planning default. The sample is too thin to judge hiring pressure."
+  },
+  "insights": [
+    {
+      "confidence": "Low",
+      "ids": [
+        "e2ae654c0f",
+        "25d91ee660",
+        "ba68d75cba",
+        "6cb434237a",
+        "3cc8e00032",
+        "257526da75"
+      ],
+      "n": 6,
+      "text": "6 matching ads across 6 named employers over 90 days. The last seven days account for 1 of them.",
+      "topic": "Demand"
+    },
+    {
+      "confidence": "Low",
+      "ids": [
+        "e2ae654c0f",
+        "6cb434237a",
+        "25d91ee660",
+        "257526da75",
+        "ba68d75cba",
+        "3cc8e00032"
+      ],
+      "n": 6,
+      "text": "All 6 employers have 1 ad each, including BuilderTREND, Cleerly, Inc., Enlyte Group, LLC.",
+      "topic": "Employers"
+    },
+    {
+      "confidence": "Low",
+      "ids": [
+        "e2ae654c0f",
+        "25d91ee660",
+        "ba68d75cba",
+        "6cb434237a",
+        "3cc8e00032",
+        "257526da75"
+      ],
+      "n": 6,
+      "text": "Pay disclosed in 6 of 6 ads (100%). Comparable ranges in 6.",
+      "topic": "Disclosure"
+    },
+    {
+      "confidence": "Low",
+      "ids": [
+        "e2ae654c0f",
+        "25d91ee660",
+        "ba68d75cba",
+        "6cb434237a",
+        "3cc8e00032",
+        "257526da75"
+      ],
+      "n": 6,
+      "text": "Median annual midpoint USD 158,750. The middle 50% spans 135,000–176,549.",
+      "topic": "Compensation"
+    },
+    {
+      "confidence": "Low",
+      "ids": [
+        "e2ae654c0f",
+        "25d91ee660",
+        "ba68d75cba",
+        "6cb434237a",
+        "3cc8e00032",
+        "257526da75"
+      ],
+      "n": 6,
+      "text": "6 of 6 ads mention Design systems.",
+      "topic": "Skills"
+    },
+    {
+      "confidence": "Low",
+      "ids": [
+        "e2ae654c0f",
+        "25d91ee660",
+        "ba68d75cba",
+        "6cb434237a",
+        "3cc8e00032",
+        "257526da75"
+      ],
+      "n": 6,
+      "text": "6 of 6 ads mention User research.",
+      "topic": "Skills"
+    },
+    {
+      "confidence": "Low",
+      "ids": [
+        "e2ae654c0f",
+        "25d91ee660",
+        "ba68d75cba",
+        "6cb434237a",
+        "257526da75"
+      ],
+      "n": 5,
+      "text": "5 of 6 ads mention Prototyping.",
+      "topic": "Skills"
+    }
+  ],
+  "recommendations": {
+    "action": "Separate contractor rates from base salaries before setting a permanent offer.",
+    "salary_band": {
+      "currency": "USD",
+      "high": 176548.75,
+      "low": 135000.0,
+      "period": "annual"
+    },
+    "skills": [
+      "Design systems",
+      "User research",
+      "Prototyping"
+    ],
+    "title": "Senior Product Designer"
+  },
+  "run_notes": {
+    "as_of": "2026-12-13",
+    "assumptions": [
+      "Snapshot replay uses literal matching and curated skill mentions without calling a model.",
+      "Below target (6 of 8) after 3 search passes. Treat the sample as directional.",
+      "Historical, hand-selected observations. Dates are the displayed posting dates. Skill lists are curated and some pay ranges are rounded by the board.",
+      "Each unique ad counts once. These are sampled postings, not a market total or a measure of candidate supply.",
+      "Pay uses one midpoint per complete range in the selected currency, without FX conversion. The middle 50% uses inclusive quartiles.",
+      "Annual equivalents use 2,080 hours, 52 weeks, 26 fortnights or 12 months. Contractor benefits may differ."
+    ],
+    "original": {
+      "currency": "USD",
+      "days": 30,
+      "level": "",
+      "location": "United States",
+      "mode": "snapshot",
+      "review": false,
+      "role": "Designer",
+      "target": 8,
+      "work": "Remote"
+    },
+    "plan": {
+      "country": "us",
+      "currency": "USD",
+      "days": 90,
+      "provider": "Himalayas",
+      "target": 8,
+      "titles": [
+        "Senior Product Designer",
+        "Sr. Product Designer"
+      ]
+    },
+    "postings_analysed": 6,
+    "questions": [
+      {
+        "answer": "Senior Product Designer",
+        "question": "Which role should we search for? Specify product, graphic or industrial design."
+      }
+    ],
+    "request": {
+      "currency": "USD",
+      "days": 30,
+      "level": "",
+      "location": "United States",
+      "mode": "snapshot",
+      "review": false,
+      "role": "Senior Product Designer",
+      "target": 8,
+      "work": "Remote"
+    },
+    "rounds": [
+      {
+        "accepted": 2,
+        "calls": [
+          "Senior Product Designer · 1",
+          "Sr. Product Designer · 1"
+        ],
+        "days": 30,
+        "duplicates": 0,
+        "error": "",
+        "invalid": 0,
+        "number": 1,
+        "outside_window": 4,
+        "received": 6
+      },
+      {
+        "accepted": 3,
+        "calls": [
+          "Senior Product Designer · 1",
+          "Sr. Product Designer · 1"
+        ],
+        "days": 60,
+        "duplicates": 2,
+        "error": "",
+        "invalid": 0,
+        "number": 2,
+        "outside_window": 1,
+        "received": 6
+      },
+      {
+        "accepted": 1,
+        "calls": [
+          "Senior Product Designer · 1",
+          "Sr. Product Designer · 1"
+        ],
+        "days": 90,
+        "duplicates": 5,
+        "error": "",
+        "invalid": 0,
+        "number": 3,
+        "outside_window": 0,
+        "received": 6
+      }
+    ]
+  },
+  "skills": [
+    {
+      "count": 6,
+      "ids": [
+        "e2ae654c0f",
+        "25d91ee660",
+        "ba68d75cba",
+        "6cb434237a",
+        "3cc8e00032",
+        "257526da75"
+      ],
+      "name": "Design systems"
+    },
+    {
+      "count": 6,
+      "ids": [
+        "e2ae654c0f",
+        "25d91ee660",
+        "ba68d75cba",
+        "6cb434237a",
+        "3cc8e00032",
+        "257526da75"
+      ],
+      "name": "User research"
+    },
+    {
+      "count": 5,
+      "ids": [
+        "e2ae654c0f",
+        "25d91ee660",
+        "ba68d75cba",
+        "6cb434237a",
+        "257526da75"
+      ],
+      "name": "Prototyping"
+    },
+    {
+      "count": 4,
+      "ids": [
+        "25d91ee660",
+        "ba68d75cba",
+        "6cb434237a",
+        "3cc8e00032"
+      ],
+      "name": "Wireframing"
+    },
+    {
+      "count": 3,
+      "ids": [
+        "e2ae654c0f",
+        "ba68d75cba",
+        "6cb434237a"
+      ],
+      "name": "Figma"
+    },
+    {
+      "count": 3,
+      "ids": [
+        "ba68d75cba",
+        "6cb434237a",
+        "257526da75"
+      ],
+      "name": "Interaction design"
+    },
+    {
+      "count": 2,
+      "ids": [
+        "ba68d75cba",
+        "257526da75"
+      ],
+      "name": "Visual design"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "e2ae654c0f"
+      ],
+      "name": "Claude"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "e2ae654c0f"
+      ],
+      "name": "Lovable"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "25d91ee660"
+      ],
+      "name": "Product analytics"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "ba68d75cba"
+      ],
+      "name": "Usability testing"
+    }
+  ],
+  "summary": "For Senior Product Designer in the United States, Scout found 6 matching ads from 6 named employers. Lead with Design systems and User research. The median annual midpoint is USD 158,750."
+}

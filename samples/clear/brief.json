@@ -1,0 +1,676 @@
+{
+  "compensation": {
+    "comparable_ids": [
+      "a9c4e2808c",
+      "710949cf0d",
+      "0a9d1bdfe7",
+      "bfa4ac822a",
+      "9cf402f03b"
+    ],
+    "currency": "USD",
+    "disclosed_ids": [
+      "9ea8a945c2",
+      "a9c4e2808c",
+      "710949cf0d",
+      "0a9d1bdfe7",
+      "bfa4ac822a",
+      "9cf402f03b"
+    ],
+    "disclosure_pct": 75.0,
+    "median": 126000.0,
+    "period": "annual",
+    "q1": 124571.5,
+    "q3": 180000.0
+  },
+  "demand": {
+    "count": 8,
+    "employers": [
+      {
+        "count": 1,
+        "ids": [
+          "a9c4e2808c"
+        ],
+        "name": "Ancestry"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "103fb69d9a"
+        ],
+        "name": "Data Surge"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "9cf402f03b"
+        ],
+        "name": "ICF"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "bfa4ac822a"
+        ],
+        "name": "NVIDIA"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "0a9d1bdfe7"
+        ],
+        "name": "Redhorse"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "710949cf0d"
+        ],
+        "name": "RTX"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "9ea8a945c2"
+        ],
+        "name": "Team Velocity"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "b7dde81027"
+        ],
+        "name": "TechStarsGroup"
+      }
+    ],
+    "recent_ids": [
+      "9ea8a945c2"
+    ]
+  },
+  "evidence": [
+    {
+      "date": "2026-12-07",
+      "employer": "Team Velocity",
+      "id": "9ea8a945c2",
+      "location": "United States",
+      "pay": {
+        "annual_midpoint": null,
+        "currency": "USD",
+        "disclosed": true,
+        "excluded": "One-sided range",
+        "high": null,
+        "low": 120000.0,
+        "period": "annual"
+      },
+      "skills": [
+        "Data modeling",
+        "Data pipelines",
+        "dbt",
+        "Git",
+        "Python",
+        "Snowflake",
+        "SQL"
+      ],
+      "title": "Senior / Mid-Level Data Engineer",
+      "url": "https://himalayas.app/companies/team-velocity/jobs/senior-mid-level-data-engineer"
+    },
+    {
+      "date": "2026-12-01",
+      "employer": "Ancestry",
+      "id": "a9c4e2808c",
+      "location": "United States",
+      "pay": {
+        "annual_midpoint": 106435.0,
+        "currency": "USD",
+        "disclosed": true,
+        "excluded": null,
+        "high": 118260.0,
+        "low": 94610.0,
+        "period": "annual"
+      },
+      "skills": [
+        "AWS",
+        "Java",
+        "MySQL",
+        "Python",
+        "SQL",
+        "Terraform"
+      ],
+      "title": "Data Engineer",
+      "url": "https://himalayas.app/companies/ancestry-com/jobs/data-engineer"
+    },
+    {
+      "date": "2026-12-01",
+      "employer": "RTX",
+      "id": "710949cf0d",
+      "location": "United States",
+      "pay": {
+        "annual_midpoint": 126000.0,
+        "currency": "USD",
+        "disclosed": true,
+        "excluded": null,
+        "high": 165000.0,
+        "low": 87000.0,
+        "period": "annual"
+      },
+      "skills": [
+        "Azure",
+        "Data modeling",
+        "dbt",
+        "Python",
+        "Snowflake",
+        "SQL"
+      ],
+      "title": "Principal Specialist Data Engineer",
+      "url": "https://himalayas.app/companies/rtx/jobs/principal-specialist-data-engineer"
+    },
+    {
+      "date": "2026-10-24",
+      "employer": "TechStarsGroup",
+      "id": "b7dde81027",
+      "location": "United States",
+      "pay": {
+        "annual_midpoint": null,
+        "currency": null,
+        "disclosed": false,
+        "excluded": "No observed pay",
+        "high": null,
+        "low": null,
+        "period": null
+      },
+      "skills": [
+        "Apache Spark",
+        "Data pipelines",
+        "Python",
+        "SQL"
+      ],
+      "title": "Data Engineer (AI)",
+      "url": "https://himalayas.app/companies/techstarsgroup/jobs/data-engineer-ai"
+    },
+    {
+      "date": "2026-10-23",
+      "employer": "Data Surge",
+      "id": "103fb69d9a",
+      "location": "United States",
+      "pay": {
+        "annual_midpoint": null,
+        "currency": null,
+        "disclosed": false,
+        "excluded": "No observed pay",
+        "high": null,
+        "low": null,
+        "period": null
+      },
+      "skills": [
+        "Airflow",
+        "Apache Spark",
+        "AWS",
+        "Azure",
+        "Data modeling",
+        "Databricks",
+        "dbt",
+        "Docker",
+        "Kubernetes",
+        "PostgreSQL",
+        "PySpark",
+        "Python",
+        "Terraform"
+      ],
+      "title": "Senior Data Engineer (Databricks) (United States)",
+      "url": "https://himalayas.app/companies/data-surge/jobs/senior-data-engineer-databricks-united-states"
+    },
+    {
+      "date": "2026-10-23",
+      "employer": "Redhorse",
+      "id": "0a9d1bdfe7",
+      "location": "United States",
+      "pay": {
+        "annual_midpoint": 180000.0,
+        "currency": "USD",
+        "disclosed": true,
+        "excluded": null,
+        "high": 190000.0,
+        "low": 170000.0,
+        "period": "annual"
+      },
+      "skills": [
+        "Apache Spark",
+        "Data governance",
+        "Data modeling",
+        "Data pipelines",
+        "Databricks",
+        "PySpark",
+        "Python",
+        "SQL"
+      ],
+      "title": "Lead Data Engineer",
+      "url": "https://himalayas.app/companies/redhorse/jobs/lead-data-engineer"
+    },
+    {
+      "date": "2026-10-20",
+      "employer": "NVIDIA",
+      "id": "bfa4ac822a",
+      "location": "United States",
+      "pay": {
+        "annual_midpoint": 219125.0,
+        "currency": "USD",
+        "disclosed": true,
+        "excluded": null,
+        "high": 270250.0,
+        "low": 168000.0,
+        "period": "annual"
+      },
+      "skills": [
+        "Airflow",
+        "Apache Spark",
+        "Data governance",
+        "Data modeling",
+        "Java",
+        "Python",
+        "SQL"
+      ],
+      "title": "Senior Data Engineer",
+      "url": "https://himalayas.app/companies/nvidia/jobs/senior-data-engineer"
+    },
+    {
+      "date": "2026-10-14",
+      "employer": "ICF",
+      "id": "9cf402f03b",
+      "location": "United States",
+      "pay": {
+        "annual_midpoint": 124571.5,
+        "currency": "USD",
+        "disclosed": true,
+        "excluded": null,
+        "high": 167644.0,
+        "low": 81499.0,
+        "period": "annual"
+      },
+      "skills": [
+        "Airflow",
+        "Apache Spark",
+        "AWS",
+        "Databricks",
+        "PostgreSQL",
+        "Python",
+        "SQL",
+        "Terraform",
+        "TypeScript"
+      ],
+      "title": "Data Engineer (Python) - Remote USA",
+      "url": "https://himalayas.app/companies/icf/jobs/data-engineer-python-remote-usa"
+    }
+  ],
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "8 employers appear in the sample. Make the pay range and role scope clear up front."
+  },
+  "insights": [
+    {
+      "confidence": "Medium",
+      "ids": [
+        "9ea8a945c2",
+        "a9c4e2808c",
+        "710949cf0d",
+        "b7dde81027",
+        "103fb69d9a",
+        "0a9d1bdfe7",
+        "bfa4ac822a",
+        "9cf402f03b"
+      ],
+      "n": 8,
+      "text": "8 matching ads across 8 named employers over 90 days. The last seven days account for 1 of them.",
+      "topic": "Demand"
+    },
+    {
+      "confidence": "Medium",
+      "ids": [
+        "a9c4e2808c",
+        "103fb69d9a",
+        "9cf402f03b",
+        "bfa4ac822a",
+        "0a9d1bdfe7",
+        "710949cf0d",
+        "9ea8a945c2",
+        "b7dde81027"
+      ],
+      "n": 8,
+      "text": "All 8 employers have 1 ad each, including Ancestry, Data Surge, ICF.",
+      "topic": "Employers"
+    },
+    {
+      "confidence": "Medium",
+      "ids": [
+        "9ea8a945c2",
+        "a9c4e2808c",
+        "710949cf0d",
+        "b7dde81027",
+        "103fb69d9a",
+        "0a9d1bdfe7",
+        "bfa4ac822a",
+        "9cf402f03b"
+      ],
+      "n": 8,
+      "text": "Pay disclosed in 6 of 8 ads (75%). Comparable ranges in 5.",
+      "topic": "Disclosure"
+    },
+    {
+      "confidence": "Low",
+      "ids": [
+        "a9c4e2808c",
+        "710949cf0d",
+        "0a9d1bdfe7",
+        "bfa4ac822a",
+        "9cf402f03b"
+      ],
+      "n": 5,
+      "text": "Median annual midpoint USD 126,000. The middle 50% spans 124,572–180,000.",
+      "topic": "Compensation"
+    },
+    {
+      "confidence": "Medium",
+      "ids": [
+        "9ea8a945c2",
+        "a9c4e2808c",
+        "710949cf0d",
+        "b7dde81027",
+        "103fb69d9a",
+        "0a9d1bdfe7",
+        "bfa4ac822a",
+        "9cf402f03b"
+      ],
+      "n": 8,
+      "text": "8 of 8 ads mention Python.",
+      "topic": "Skills"
+    },
+    {
+      "confidence": "Low",
+      "ids": [
+        "9ea8a945c2",
+        "a9c4e2808c",
+        "710949cf0d",
+        "b7dde81027",
+        "0a9d1bdfe7",
+        "bfa4ac822a",
+        "9cf402f03b"
+      ],
+      "n": 7,
+      "text": "7 of 8 ads mention SQL.",
+      "topic": "Skills"
+    },
+    {
+      "confidence": "Low",
+      "ids": [
+        "b7dde81027",
+        "103fb69d9a",
+        "0a9d1bdfe7",
+        "bfa4ac822a",
+        "9cf402f03b"
+      ],
+      "n": 5,
+      "text": "5 of 8 ads mention Apache Spark.",
+      "topic": "Skills"
+    }
+  ],
+  "recommendations": {
+    "action": "This band mixes levels. Set seniority first and rerun before pricing the offer.",
+    "salary_band": {
+      "currency": "USD",
+      "high": 180000.0,
+      "low": 124571.5,
+      "period": "annual"
+    },
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark"
+    ],
+    "title": "Data Engineer"
+  },
+  "run_notes": {
+    "as_of": "2026-12-13",
+    "assumptions": [
+      "Snapshot replay uses literal matching and curated skill mentions without calling a model.",
+      "Historical, hand-selected observations. Dates are the displayed posting dates. Skill lists are curated and some pay ranges are rounded by the board.",
+      "Each unique ad counts once. These are sampled postings, not a market total or a measure of candidate supply.",
+      "Pay uses one midpoint per complete range in the selected currency, without FX conversion. The middle 50% uses inclusive quartiles."
+    ],
+    "original": {
+      "currency": "USD",
+      "days": 90,
+      "level": "",
+      "location": "United States",
+      "mode": "snapshot",
+      "review": false,
+      "role": "Data Engineer",
+      "target": 8,
+      "work": "Remote"
+    },
+    "plan": {
+      "country": "us",
+      "currency": "USD",
+      "days": 90,
+      "provider": "Himalayas",
+      "target": 8,
+      "titles": [
+        "Data Engineer"
+      ]
+    },
+    "postings_analysed": 8,
+    "questions": [],
+    "request": {
+      "currency": "USD",
+      "days": 90,
+      "level": "",
+      "location": "United States",
+      "mode": "snapshot",
+      "review": false,
+      "role": "Data Engineer",
+      "target": 8,
+      "work": "Remote"
+    },
+    "rounds": [
+      {
+        "accepted": 8,
+        "calls": [
+          "Data Engineer · 1"
+        ],
+        "days": 90,
+        "duplicates": 0,
+        "error": "",
+        "invalid": 0,
+        "number": 1,
+        "outside_window": 0,
+        "received": 8
+      }
+    ]
+  },
+  "skills": [
+    {
+      "count": 8,
+      "ids": [
+        "9ea8a945c2",
+        "a9c4e2808c",
+        "710949cf0d",
+        "b7dde81027",
+        "103fb69d9a",
+        "0a9d1bdfe7",
+        "bfa4ac822a",
+        "9cf402f03b"
+      ],
+      "name": "Python"
+    },
+    {
+      "count": 7,
+      "ids": [
+        "9ea8a945c2",
+        "a9c4e2808c",
+        "710949cf0d",
+        "b7dde81027",
+        "0a9d1bdfe7",
+        "bfa4ac822a",
+        "9cf402f03b"
+      ],
+      "name": "SQL"
+    },
+    {
+      "count": 5,
+      "ids": [
+        "b7dde81027",
+        "103fb69d9a",
+        "0a9d1bdfe7",
+        "bfa4ac822a",
+        "9cf402f03b"
+      ],
+      "name": "Apache Spark"
+    },
+    {
+      "count": 5,
+      "ids": [
+        "9ea8a945c2",
+        "710949cf0d",
+        "103fb69d9a",
+        "0a9d1bdfe7",
+        "bfa4ac822a"
+      ],
+      "name": "Data modeling"
+    },
+    {
+      "count": 3,
+      "ids": [
+        "103fb69d9a",
+        "bfa4ac822a",
+        "9cf402f03b"
+      ],
+      "name": "Airflow"
+    },
+    {
+      "count": 3,
+      "ids": [
+        "a9c4e2808c",
+        "103fb69d9a",
+        "9cf402f03b"
+      ],
+      "name": "AWS"
+    },
+    {
+      "count": 3,
+      "ids": [
+        "9ea8a945c2",
+        "b7dde81027",
+        "0a9d1bdfe7"
+      ],
+      "name": "Data pipelines"
+    },
+    {
+      "count": 3,
+      "ids": [
+        "103fb69d9a",
+        "0a9d1bdfe7",
+        "9cf402f03b"
+      ],
+      "name": "Databricks"
+    },
+    {
+      "count": 3,
+      "ids": [
+        "9ea8a945c2",
+        "710949cf0d",
+        "103fb69d9a"
+      ],
+      "name": "dbt"
+    },
+    {
+      "count": 3,
+      "ids": [
+        "a9c4e2808c",
+        "103fb69d9a",
+        "9cf402f03b"
+      ],
+      "name": "Terraform"
+    },
+    {
+      "count": 2,
+      "ids": [
+        "710949cf0d",
+        "103fb69d9a"
+      ],
+      "name": "Azure"
+    },
+    {
+      "count": 2,
+      "ids": [
+        "0a9d1bdfe7",
+        "bfa4ac822a"
+      ],
+      "name": "Data governance"
+    },
+    {
+      "count": 2,
+      "ids": [
+        "a9c4e2808c",
+        "bfa4ac822a"
+      ],
+      "name": "Java"
+    },
+    {
+      "count": 2,
+      "ids": [
+        "103fb69d9a",
+        "9cf402f03b"
+      ],
+      "name": "PostgreSQL"
+    },
+    {
+      "count": 2,
+      "ids": [
+        "103fb69d9a",
+        "0a9d1bdfe7"
+      ],
+      "name": "PySpark"
+    },
+    {
+      "count": 2,
+      "ids": [
+        "9ea8a945c2",
+        "710949cf0d"
+      ],
+      "name": "Snowflake"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "103fb69d9a"
+      ],
+      "name": "Docker"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "9ea8a945c2"
+      ],
+      "name": "Git"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "103fb69d9a"
+      ],
+      "name": "Kubernetes"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "a9c4e2808c"
+      ],
+      "name": "MySQL"
+    },
+    {
+      "count": 1,
+      "ids": [
+        "9cf402f03b"
+      ],
+      "name": "TypeScript"
+    }
+  ],
+  "summary": "For Data Engineer in the United States, Scout found 8 matching ads from 8 named employers. Lead with Python and SQL. The median annual midpoint is USD 126,000."
+}
