@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23473ddd'/%3E%3Cpath d='M4 27L13 13L28 5L19 19Z' fill='white'/%3E%3C/svg%3E"
+    />
+    <title>Scout | Talent market briefs</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <svg viewBox="0 0 38 38" width="34" height="34" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="4.6">
+            <path d="M4 25 A16 16 0 0 1 29 6 M34 13 A16 16 0 0 1 9 32" />
+            <path d="M11 21 A8 8 0 0 1 22 11 M27 17 A8 8 0 0 1 16 27" />
+          </g>
+          <path d="M3 33 15 16 35 5 23 22Z" fill="currentColor" /></svg
+        >Scout
+      </div>
+      <button id="new" class="primary"><i data-icon="plus"></i>New brief <kbd>N</kbd></button>
+      <a
+        id="viewer"
+        class="primary"
+        hidden
+        href="https://github.com/HaroonSaifi17/talent-market-scout#run-locally"
+        >Run Scout locally <i data-icon="right"></i
+      ></a>
+      <div class="library">
+        <section id="examples">
+          <h4>Sample briefs</h4>
+          <button data-sample="clear">
+            <i data-icon="file"></i><span>Data Engineer<small>United States</small></span>
+          </button>
+          <button data-sample="ambiguous">
+            <i data-icon="file"></i><span>Product Designer<small>United States</small></span>
+          </button>
+        </section>
+        <section id="recent" hidden>
+          <h4>Recent searches</h4>
+          <div id="list"></div>
+        </section>
+      </div>
+      <footer>
+        <button id="about"><i data-icon="book"></i>How Scout works</button>
+        <span id="status" role="status">Local workspace</span>
+      </footer>
+    </aside>
+    <main id="workspace">
+      <header>
+        <div class="crumb"><i data-icon="folder"></i>Briefs<span>/</span><b id="edition"></b></div>
+        <div class="tools">
+          <a hidden id="watch" href="https://haroonsaifi17.github.io/talent-market-scout/watch.html"
+            >Walkthrough <i data-icon="right"></i
+          ></a>
+          <button id="repeat"><i data-icon="play"></i>Run again</button>
+          <details id="exports">
+            <summary><i data-icon="download"></i>Export<i data-icon="down"></i></summary>
+            <section>
+              <button id="md">Markdown</button><button id="json">JSON</button
+              ><button id="print">Print or save PDF</button>
+            </section>
+          </details>
+        </div>
+      </header>
+      <div id="error" role="alert" hidden></div>
+      <article id="result" hidden>
+        <div class="print-brand"><b>Scout</b><span id="print-info"></span></div>
+        <div class="title">
+          <h1 id="heading"></h1>
+          <div id="outlook"></div>
+        </div>
+        <div id="meta"></div>
+        <nav aria-label="Brief views">
+          <button data-tab="overview">Overview</button>
+          <button data-tab="sources">Evidence <span id="count"></span></button>
+          <button data-tab="history">Run notes</button>
+        </nav>
+        <div id="body"></div>
+      </article>
+    </main>
+    <dialog id="drawer" aria-labelledby="dialog-title">
+      <div class="dialog-head">
+        <h2 id="dialog-title">New market brief</h2>
+        <button id="close" aria-label="Close"><i data-icon="close"></i></button>
+      </div>
+      <div id="problem" role="alert" hidden></div>
+      <form id="request">
+        <div class="modes">
+          <label
+            ><input type="radio" name="mode" value="snapshot" checked /><span
+              >Sample data</span
+            ></label
+          >
+          <label><input type="radio" name="mode" value="live" /><span>Live search</span></label>
+        </div>
+        <p id="data-note"></p>
+        <div id="presets">
+          <button type="button" data-preset="clear">Data Engineer</button
+          ><button type="button" data-preset="ambiguous">Designer</button>
+        </div>
+        <label>Role<input name="role" maxlength="100" placeholder="e.g. Designer" /></label>
+        <label
+          >Location<input name="location" maxlength="100" placeholder="City or country"
+        /></label>
+        <div class="pair">
+          <label
+            >Workplace<select name="work">
+              <option>Remote</option>
+              <option>Any</option>
+              <option>Hybrid</option>
+              <option>On-site</option>
+            </select></label
+          >
+          <label
+            >Seniority<select name="level">
+              <option value="">All levels</option>
+              <option>Junior</option>
+              <option>Senior</option>
+              <option>Lead</option>
+              <option>Staff</option>
+            </select></label
+          >
+        </div>
+        <div class="pair">
+          <label>Target ads<input name="target" type="number" min="1" max="300" required /></label>
+          <label>Days back<input name="days" type="number" min="7" max="90" required /></label>
+          <label
+            >Currency<input
+              name="currency"
+              placeholder="Auto"
+              pattern="[A-Z]{3}"
+              maxlength="3"
+              title="Three uppercase letters"
+          /></label>
+        </div>
+        <label class="check"
+          ><input type="checkbox" name="review" />Review the plan before fetching ads</label
+        >
+        <button class="primary">Start search <i data-icon="right"></i></button>
+      </form>
+      <section id="interact" hidden></section>
+    </dialog>
+  </body>
+</html>
