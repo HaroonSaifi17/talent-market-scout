@@ -1,0 +1,14 @@
+.env*
+!.env.example
+*.pdf
+*.sqlite*
+.venv/
+.cache/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+runs/
+.DS_Store
+!docs/design.pdf
+!samples/*/brief.pdf
