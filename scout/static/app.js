@@ -138,8 +138,18 @@ form.onsubmit = (e) => {
   request.review = fields.review.checked;
   execute({ action: "start", request });
 };
+function recentBriefs() {
+  try {
+    const entries = JSON.parse(localStorage.getItem("scoutRecents") || "[]");
+    if (!Array.isArray(entries)) return [];
+    return entries.filter((item) => typeof item?.id === "string").slice(0, 7);
+  } catch {
+    // An unreadable cache should never prevent opening the sample briefs.
+    return [];
+  }
+}
 function library() {
-  const recents = JSON.parse(localStorage.getItem("scoutRecents") || "[]");
+  const recents = recentBriefs();
   $("recent").hidden = !recents.length;
   $("list").innerHTML = recents
     .map(
@@ -187,9 +197,7 @@ async function execute(payload) {
     else {
       if (result.thread) {
         const n = result.brief.run_notes.request;
-        const list = JSON.parse(localStorage.getItem("scoutRecents") || "[]").filter(
-          (x) => x.id !== result.thread,
-        );
+        const list = recentBriefs().filter((x) => x.id !== result.thread);
         list.unshift({ id: result.thread, role: n.role, place: n.location });
         localStorage.setItem("scoutRecents", JSON.stringify(list.slice(0, 7)));
         library();
