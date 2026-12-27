@@ -1,5 +1,7 @@
 # Scout · Talent market briefs
 
+![Python](https://img.shields.io/badge/Python-3.12%E2%80%933.14-3776ab) ![uv](https://img.shields.io/badge/uv-DE5FE9)
+
 [Explore both briefs](https://haroonsaifi17.github.io/talent-market-scout/) · [Watch the walkthrough · 2m 47s](https://haroonsaifi17.github.io/talent-market-scout/watch.html) · [Read the one-page design note](https://haroonsaifi17.github.io/talent-market-scout/design.pdf)
 
 Scout turns a role and a location into a hiring brief. It asks for missing details, searches job ads, checks relevance and suggests a title, skills and a pay band when the evidence supports one. Select a figure to inspect its sources.
